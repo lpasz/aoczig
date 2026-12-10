@@ -1,0 +1,3 @@
+[submodule "src/assets"]
+	path = src/assets
+	url = git@github.com:lpasz/aoc-assets.git

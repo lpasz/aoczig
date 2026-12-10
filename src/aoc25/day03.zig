@@ -1,6 +1,6 @@
 const std = @import("std");
-const example = @embedFile("./day03/example.txt");
-const input = @embedFile("./day03/input.txt");
+const example = @embedFile("../assets/aoc25/day03/example.txt");
+const input = @embedFile("../assets/aoc25/day03/input.txt");
 
 fn max(n: u128, m: u128) u128 {
     if (n > m) {

@@ -1,6 +1,6 @@
 const std = @import("std");
-const example = @embedFile("./day08/example.txt");
-const input = @embedFile("./day08/input.txt");
+const example = @embedFile("../assets/aoc25/day08/example.txt");
+const input = @embedFile("../assets/aoc25/day08/input.txt");
 
 const Distance = struct {
     distance: usize,

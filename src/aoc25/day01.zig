@@ -1,6 +1,6 @@
 const std = @import("std");
-const example = @embedFile("./day01/example.txt");
-const input = @embedFile("./day01/input.txt");
+const example = @embedFile("../assets/aoc25/day01/example.txt");
+const input = @embedFile("../assets/aoc25/day01/input.txt");
 
 const Counter = struct {
     value: u64,

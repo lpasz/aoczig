@@ -1,6 +1,6 @@
 const std = @import("std");
-const example = @embedFile("./day05/example.txt");
-const input = @embedFile("./day05/input.txt");
+const example = @embedFile("../assets/aoc25/day05/example.txt");
+const input = @embedFile("../assets/aoc25/day05/input.txt");
 
 pub fn part1(data: []const u8) !u128 {
     var gpa = std.heap.GeneralPurposeAllocator(.{}){};

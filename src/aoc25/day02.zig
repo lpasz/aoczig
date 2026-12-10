@@ -1,6 +1,6 @@
 const std = @import("std");
-const example = @embedFile("./day02/example.txt");
-const input = @embedFile("./day02/input.txt");
+const example = @embedFile("../assets/aoc25/day02/example.txt");
+const input = @embedFile("../assets/aoc25/day02/input.txt");
 
 pub fn part1(data: []const u8) !u64 {
     const trim = std.mem.trim(u8, data, "\n");

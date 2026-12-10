@@ -1,6 +1,6 @@
 const std = @import("std");
-const example = @embedFile("./day07/example.txt");
-const input = @embedFile("./day07/input.txt");
+const example = @embedFile("../assets/aoc25/day07/example.txt");
+const input = @embedFile("../assets/aoc25/day07/input.txt");
 
 const Point = struct {
     x: usize,
